@@ -1,6 +1,6 @@
 {
-	"name": "testtemplate",
-	"description": "Build a personal website, blog, or portfolio with Astro.",
+	"name": "morefordwebsite",
+	"description": "Build the Moreford website, blog, or portfolio with Astro.",
 	"cloudflare": {
 		"label": "Astro Framework Starter",
 		"products": [
