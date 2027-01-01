@@ -38,7 +38,8 @@ body {
 	margin: 0;
 	padding: 0;
 	text-align: left;
-	background: linear-gradient(var(--blue-light)) no-repeat;
+	/*background: linear-gradient(var(--blue-light)) no-repeat;*/
+	background-color: rgb(var(--blue-light));
 	background-size: 100% 600px;
 	word-wrap: break-word;
 	overflow-wrap: break-word;
@@ -51,7 +52,7 @@ main {
 	max-width: calc(100% - 2em);
 	margin: auto;
 	padding: 3em 1em;
-	background: linear-gradient(var(--blue-light)) no-repeat;
+	background-color: rgb(var(--blue-light));
 }
 h1,
 h2,
@@ -65,7 +66,7 @@ h6 {
 }
 h1 {
 	font-size: 3.052em;
-	background-color: rgb(var(--blue));
+	background-color: rgb(var(--blue-light));
 }
 h2 {
 	font-size: 2.441em;
