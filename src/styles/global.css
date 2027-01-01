@@ -38,7 +38,7 @@ body {
 	padding: 0;
 	text-align: left;
 	/*background: linear-gradient(var(--gray-gradient)) no-repeat;*/
-	background: linear-gradient(var(--blue)) no-repeat;
+	background: var(--blue);
 	background-size: 100% 600px;
 	word-wrap: break-word;
 	overflow-wrap: break-word;
