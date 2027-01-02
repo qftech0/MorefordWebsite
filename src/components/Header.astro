@@ -1,17 +1,24 @@
 ---
 import HeaderLink from './HeaderLink.astro';
-import { SITE_TITLE } from '../consts';
+import { SITE_TITLE, SITE_DESCRIPTION, SITE_LOGO } from '../consts';
 ---
 
 <header>
 	<nav>
-		<h2><a href="/">{SITE_TITLE}</a></h2>
+		<h2><a href="/" >{SITE_TITLE}</a></h2>
 		<div class="internal-links">
 			<HeaderLink href="/">Home</HeaderLink>
+			<HeaderLink href="/history">History</HeaderLink>
+			<HeaderLink href="/freemasonry">Freemasonry</HeaderLink>
+			<HeaderLink href="/contact">Contact</HeaderLink>
 			<HeaderLink href="/blog">Blog</HeaderLink>
 			<HeaderLink href="/about">About</HeaderLink>
 		</div>
-		<!--<div class="social-links">
+		<div class="logo-image">
+			{SITE_LOGO && <img width={200} height={100} src={SITE_LOGO} alt="{SITE_DESCRIPTION}" />}
+		</div>
+		<!--
+		<div class="social-links">
 			<a href="https://m.webtoo.ls/@astro" target="_blank">
 				<span class="sr-only">Follow Astro on Mastodon</span>
 				<svg viewBox="0 0 16 16" aria-hidden="true" width="32" height="32"
@@ -39,7 +46,8 @@ import { SITE_TITLE } from '../consts';
 					></path></svg
 				>
 			</a>
-		</div>-->
+		</div>
+		-->
 	</nav>
 </header>
 <style>
