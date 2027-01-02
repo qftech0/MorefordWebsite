@@ -28,24 +28,24 @@
   ]
 }
 
-// Astro
-{
- "version": "0.2.0",
- "configurations": [
-  {
-   "command": "pnpm dev",
-   "name": "Development server",
-   "request": "launch",
-   "type": "node-terminal"
-  },
-  {
-   "command": "pnpm build",
-   "name": "Build",
-   "request": "launch",
-   "type": "node-terminal"
-  }
- ]
-}
+// // Astro
+// {
+//  "version": "0.2.0",
+//  "configurations": [
+//   {
+//    "command": "pnpm dev",
+//    "name": "Development server",
+//    "request": "launch",
+//    "type": "node-terminal"
+//   },
+//   {
+//    "command": "pnpm build",
+//    "name": "Build",
+//    "request": "launch",
+//    "type": "node-terminal"
+//   }
+//  ]
+// }
 
 //{
     // Use IntelliSense to learn about possible attributes.
