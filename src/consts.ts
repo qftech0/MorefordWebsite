@@ -3,4 +3,4 @@
 
 export const SITE_TITLE = "Moreford Masons";
 export const SITE_DESCRIPTION = "Welcome to the Moreford Masons' website";
-export const SITE_LOGO = "UnitedLogo.png";
+export const SITE_LOGO = "/UnitedLogo.png";
