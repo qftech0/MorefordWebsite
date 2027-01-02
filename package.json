@@ -1,5 +1,5 @@
 {
-	"name": "morefordwebsite",
+	"name": "Moreford Masons",
 	"description": "Build the Moreford website, blog, or portfolio with Astro.",
 	"cloudflare": {
 		"label": "Astro Framework Starter",
@@ -35,5 +35,18 @@
 		"dev": "astro dev",
 		"preview": "astro build && wrangler dev"
 	},
-	"type": "module"
+	"type": "module",
+	"version": "1.0.0",
+	"main": "index.js",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/qftech0/MorefordWebsite.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/qftech0/MorefordWebsite/issues"
+	},
+	"homepage": "https://github.com/qftech0/MorefordWebsite#readme"
 }
